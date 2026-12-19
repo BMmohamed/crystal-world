@@ -51,3 +51,8 @@ npm run dev
 - العميل يرسل فقط: معرّف المنتج، اللون/الحجم، الكمية، وبيانات التوصيل. الأسعار والإجماليات وسعر الصرف تُحسب داخل `create_verified_order` في قاعدة البيانات.
 - تعديل/إلغاء الطلب من الزبون يتطلب `edit_token` وحالة `pending`.
 - كل مسارات `/api/admin/*` تتحقق من الجلسة ومن جدول `admin_users`.
+
+## Backup & Restore
+
+- **Admin → النسخ الاحتياطي (`/admin/backup`)**: download a full JSON backup (settings, categories, products, orders) or a products CSV for Excel; restore a JSON backup after a preview (update/insert counts, conflict check). Restore upserts by id and never deletes; orders are restored only if you tick the option. Apply `supabase/migrations/004_backup.sql` first.
+- **Local full backup**: `npm run backup` → `backups/db/*.json` (same format, restorable from the admin page) + every file of the `store-media` bucket in `backups/media/` (incremental). Needs `SUPABASE_SERVICE_ROLE_KEY` in `.env.local`. `backups/` is git-ignored because it contains customer data — keep copies somewhere safe (external drive / private cloud).

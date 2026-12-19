@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
-import { FolderTree, LayoutDashboard, LogOut, Package, Receipt, Settings, Store, Trash2 } from "lucide-react";
+import { DatabaseBackup, FolderTree, LayoutDashboard, LogOut, Package, Receipt, Settings, Store, Trash2 } from "lucide-react";
 import type { AdminMode } from "@/lib/admin-auth";
 import { supabaseBrowser, supabaseEnabledInBrowser } from "@/lib/supabase-browser";
 import { useToast } from "@/components/ui/Toast";
@@ -16,6 +16,7 @@ const NAV = [
   { href: "/admin/products", label: "المنتجات", icon: Package },
   { href: "/admin/categories", label: "الأقسام", icon: FolderTree },
   { href: "/admin/settings", label: "الإعدادات", icon: Settings },
+  { href: "/admin/backup", label: "النسخ الاحتياطي", icon: DatabaseBackup },
 ];
 
 export function AdminShell({ mode, email, children }: { mode: AdminMode; email: string | null; children: React.ReactNode }) {
