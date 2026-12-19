@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* Currency variants: <html data-currency="USD|SYP"> is set before first paint. */
+@custom-variant usd (&:where([data-currency="USD"], [data-currency="USD"] *));
+@custom-variant syp (&:where([data-currency="SYP"], [data-currency="SYP"] *));
+
+@theme {
+  --color-ivory: #faf8f5;
+  --color-surface: #ffffff;
+  --color-line: #eae5dc;
+  --color-soft: #f4f0e8;
+  --color-ink: #181614;
+  --color-muted: #78716c;
+  --color-gold: #c59b5f;
+  --color-gold-hover: #b0874e;
+
+  --shadow-pill: 0 12px 32px -8px rgb(24 22 20 / 0.45);
+  --shadow-card: 0 1px 2px rgb(24 22 20 / 0.04);
+}
+
+:root {
+  --app-font: var(--font-cairo), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+:root:lang(en) {
+  --app-font: var(--font-jakarta), var(--font-cairo), ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme inline {
+  --font-sans: var(--app-font);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--app-font);
+  overflow-x: hidden;
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
