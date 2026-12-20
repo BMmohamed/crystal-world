@@ -7,6 +7,7 @@ import { CurrencyProvider } from "@/components/store/CurrencyProvider";
 import { currencyBootScript } from "@/lib/currency-boot";
 import { ToastProvider } from "@/components/ui/Toast";
 import { getStoreSettings } from "@/lib/catalog";
+import { SiteAnalytics } from "@/components/store/SiteAnalytics";
 import "../globals.css";
 
 const cairo = Cairo({ subsets: ["arabic", "latin"], variable: "--font-cairo", display: "swap" });
@@ -60,6 +61,7 @@ export default async function LocaleLayout({
             <ToastProvider>{children}</ToastProvider>
           </CurrencyProvider>
         </LocaleProvider>
+        <SiteAnalytics />
       </body>
     </html>
   );
