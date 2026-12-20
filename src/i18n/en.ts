@@ -81,7 +81,9 @@ export const en: Dictionary = {
   footer: {
     tagline: "Syria — Safe delivery to all governorates",
     categories: "Categories",
-    packagingPolicy: "Packaging Policy",
+    packagingPolicy: "Shipping & Returns",
+    terms: "Terms",
+    privacy: "Privacy",
     contact: "Contact Us",
     rights: (year: number, name: string) => `© ${year} ${name}`,
   },
@@ -99,6 +101,10 @@ export const en: Dictionary = {
     itemsCount: (n: number) => `${n} ${n === 1 ? "item" : "items"}`,
   },
   checkout: {
+    agreePrefix: "By placing your order you agree to the ",
+    agreeTerms: "Terms",
+    agreeAnd: " and the ",
+    agreeShipping: "Shipping & Returns policy",
     name: "Name",
     namePlaceholder: "Full name",
     governorate: "Governorate",

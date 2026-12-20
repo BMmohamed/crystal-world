@@ -31,8 +31,16 @@ export function Footer({ settings, locale }: { settings: StoreSettings; locale: 
               {t.footer.categories}
             </Link>
             <span aria-hidden className="size-1 rounded-full bg-white/30" />
-            <Link href="/#packaging" className="hover:text-gold">
+            <Link href="/policies/shipping-returns" className="hover:text-gold">
               {t.footer.packagingPolicy}
+            </Link>
+            <span aria-hidden className="size-1 rounded-full bg-white/30" />
+            <Link href="/policies/terms" className="hover:text-gold">
+              {t.footer.terms}
+            </Link>
+            <span aria-hidden className="size-1 rounded-full bg-white/30" />
+            <Link href="/policies/privacy" className="hover:text-gold">
+              {t.footer.privacy}
             </Link>
             <span aria-hidden className="size-1 rounded-full bg-white/30" />
             <a href={wa} target="_blank" rel="noopener noreferrer" className="hover:text-gold">

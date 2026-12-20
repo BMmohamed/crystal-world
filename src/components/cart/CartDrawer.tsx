@@ -237,6 +237,12 @@ export function CartDrawer() {
               <MessageSquareText className="size-5" />
               {submitting ? t.checkout.sending : t.checkout.submit}
             </button>
+            <p className="mt-3 text-center text-xs leading-6 text-muted">
+              {t.checkout.agreePrefix}
+              <Link href="/policies/terms" onClick={cart.close} className="font-semibold text-ink underline underline-offset-2">{t.checkout.agreeTerms}</Link>
+              {t.checkout.agreeAnd}
+              <Link href="/policies/shipping-returns" onClick={cart.close} className="font-semibold text-ink underline underline-offset-2">{t.checkout.agreeShipping}</Link>
+            </p>
           </div>
         </form>
       )}

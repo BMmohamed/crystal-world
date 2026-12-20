@@ -79,7 +79,9 @@ export const ar = {
   footer: {
     tagline: "سوريا — توصيل آمن لكافة المحافظات",
     categories: "الأقسام",
-    packagingPolicy: "سياسة التغليف",
+    packagingPolicy: "الشحن والإرجاع",
+    terms: "الشروط والأحكام",
+    privacy: "سياسة الخصوصية",
     contact: "تواصل معنا",
     rights: (year: number, name: string) => `© ${year} ${name}`,
   },
@@ -97,6 +99,10 @@ export const ar = {
     itemsCount: (n: number) => `${n} قطعة`,
   },
   checkout: {
+    agreePrefix: "بإرسال الطلب أنت توافق على ",
+    agreeTerms: "الشروط والأحكام",
+    agreeAnd: " و",
+    agreeShipping: "سياسة الشحن والإرجاع",
     name: "الاسم",
     namePlaceholder: "الاسم الكامل",
     governorate: "المحافظة",
