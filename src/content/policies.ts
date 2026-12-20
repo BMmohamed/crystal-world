@@ -38,8 +38,16 @@ const shippingAr: PolicyDoc = {
       heading: "التوصيل",
       bullets: [
         "نوصل إلى جميع المحافظات السورية عبر شركات شحن معتمدة.",
-        "يُتفق على رسوم الشحن وموعد التوصيل المتوقع معك عبر واتساب عند تأكيد الطلب، وتختلف حسب المحافظة وحجم الشحنة.",
+        "رسوم الشحن تختلف من محافظة لأخرى، ونبلغك بها مع موعد التوصيل المتوقع عبر واتساب عند تأكيد الطلب.",
         "يرجى التأكد من صحة الاسم والعنوان؛ التأخير الناتج عن بيانات غير صحيحة لا يتحمله المتجر.",
+      ],
+    },
+    {
+      heading: "الدفع",
+      bullets: [
+        "الدفع عند الاستلام نقداً لمندوب التوصيل.",
+        "أو بحوالة عبر شام كاش قبل تسليم الطلب لشركة الشحن.",
+        "رسوم الشحن غير مشمولة في إجمالي المنتجات وتُضاف حسب المحافظة.",
       ],
     },
     {
@@ -62,9 +70,11 @@ const shippingAr: PolicyDoc = {
     },
     {
       heading: "وصول قطعة مكسورة أو غير مطابقة",
+      highlight: true,
       bullets: [
-        "إذا وصلت قطعة مكسورة أو مختلفة عن طلبك، صوّرها مع التغليف وراسلنا عبر واتساب خلال 3 أيام من الاستلام.",
+        "افحص الشحنة فور استلامها. إذا وصلت قطعة مكسورة أو مختلفة عن طلبك، صوّرها مع التغليف وأرسل الصورة عبر واتساب خلال ساعات قليلة من الاستلام.",
         "في هذه الحالة نستبدل القطعة أو نعيد ثمنها دون أن يتحمّل الزبون أي رسوم شحن.",
+        "إذا مرّت 24 ساعة على استلام الشحنة دون إرسال صورة للقطعة المكسورة، يُعتبر الطلب مستلَماً كاملاً وسليماً، ويُخلي المتجر مسؤوليته عن أي كسر بعد ذلك.",
       ],
     },
   ],
@@ -85,8 +95,16 @@ const shippingEn: PolicyDoc = {
       heading: "Delivery",
       bullets: [
         "We deliver to all Syrian governorates through trusted shipping companies.",
-        "Shipping fees and the expected delivery time are agreed with you on WhatsApp when your order is confirmed; they depend on the governorate and the size of the shipment.",
+        "Shipping fees differ from one governorate to another; we tell you the fee and the expected delivery time on WhatsApp when your order is confirmed.",
         "Please make sure your name and address are correct; the store is not responsible for delays caused by incorrect details.",
+      ],
+    },
+    {
+      heading: "Payment",
+      bullets: [
+        "Cash on delivery, paid to the courier.",
+        "Or a Sham Cash transfer before the order is handed to the shipping company.",
+        "Shipping fees are not included in the product total and are added according to the governorate.",
       ],
     },
     {
@@ -109,9 +127,11 @@ const shippingEn: PolicyDoc = {
     },
     {
       heading: "Broken or incorrect items",
+      highlight: true,
       bullets: [
-        "If a piece arrives broken or different from what you ordered, photograph it with its packaging and message us on WhatsApp within 3 days of delivery.",
+        "Check your shipment as soon as it arrives. If a piece is broken or different from what you ordered, photograph it with its packaging and send the photo on WhatsApp within a few hours of delivery.",
         "In that case we replace the piece or refund it, and the customer pays no shipping fees.",
+        "If 24 hours pass after delivery without a photo of the broken piece, the order is considered received complete and intact, and the store is no longer responsible for any breakage.",
       ],
     },
   ],
@@ -127,14 +147,15 @@ const termsAr: PolicyDoc = {
         "الأسعار محددة بالدولار الأمريكي، ويُعرض ما يعادلها بالليرة السورية حسب سعر الصرف المعتمد في المتجر.",
         "يُثبَّت سعر الصرف لحظة إرسال الطلب، ولا يتغير إجمالي طلبك بالليرة إذا تغيّر سعر الصرف لاحقاً.",
         "تُحسب أسعار الطلب دائماً من بيانات المتجر الرسمية؛ وفي حال وجود خطأ واضح في سعر منتج نتواصل معك قبل تأكيد الطلب.",
-        "رسوم الشحن غير مشمولة في إجمالي المنتجات، ويُتفق عليها عند تأكيد الطلب.",
+        "رسوم الشحن غير مشمولة في إجمالي المنتجات، وتختلف من محافظة لأخرى، ونبلغك بها عند تأكيد الطلب.",
       ],
     },
     {
       heading: "الطلب والتأكيد",
       bullets: [
         "عند إرسال الطلب يحصل على رقم فاتورة (CRY-…) ويصبح بحالة «قيد المراجعة».",
-        "لا يُعدّ الطلب نهائياً إلا بعد تأكيده من المتجر عبر واتساب، ويُتفق على طريقة الدفع حينها.",
+        "لا يُعدّ الطلب نهائياً إلا بعد تأكيده من المتجر عبر واتساب.",
+        "الدفع عند الاستلام، أو بحوالة شام كاش قبل تسليم الطلب لشركة الشحن.",
         "يحق للمتجر الاعتذار عن طلب إذا نفدت كمية منتج أو تعذّر التوصيل، مع إبلاغك بذلك.",
       ],
     },
@@ -152,6 +173,7 @@ const termsAr: PolicyDoc = {
         "التعديل أو الإلغاء قبل تسليم الطلب لشركة الشحن مجاني.",
         "التعديل أو الإلغاء بعد تسليم الطلب لشركة الشحن أو أثناء الشحن: يدفع الزبون رسوم الشحن فقط.",
         "الإرجاع خلال 3 أيام من يوم استلام الشحنة، ويدفع الزبون رسوم الشحن فقط.",
+        "القطعة المكسورة: تُرسل صورتها خلال ساعات قليلة من الاستلام، وبعد 24 ساعة دون صورة يُعتبر الطلب مستلَماً كاملاً ويُخلي المتجر مسؤوليته.",
         "التفاصيل الكاملة في صفحة سياسة الشحن والتغليف والإرجاع.",
       ],
     },
@@ -179,14 +201,15 @@ const termsEn: PolicyDoc = {
         "Prices are set in US dollars, and the Syrian pound equivalent is shown using the store's exchange rate.",
         "The exchange rate is locked when you place your order; your total in SYP does not change if the rate changes later.",
         "Order prices are always calculated from the store's official data; if a product shows a clearly wrong price, we will contact you before confirming the order.",
-        "Shipping fees are not included in the product total and are agreed when the order is confirmed.",
+        "Shipping fees are not included in the product total; they differ by governorate and we tell you the fee when the order is confirmed.",
       ],
     },
     {
       heading: "Orders and confirmation",
       bullets: [
         "When you place an order it receives an invoice number (CRY-…) and its status is “Under review”.",
-        "An order is final only once the store confirms it on WhatsApp; the payment method is agreed at that point.",
+        "An order is final only once the store confirms it on WhatsApp.",
+        "Payment is cash on delivery, or a Sham Cash transfer before the order is handed to the shipping company.",
         "The store may decline an order if a product is out of stock or delivery is not possible, and will let you know.",
       ],
     },
@@ -204,6 +227,7 @@ const termsEn: PolicyDoc = {
         "Changing or cancelling before the order is handed to the shipping company is free.",
         "Changing or cancelling after the order is handed to the shipping company or while in transit: the customer pays the shipping fees only.",
         "Returns are accepted within 3 days of receiving the shipment; the customer pays the shipping fees only.",
+        "Broken pieces: send a photo within a few hours of delivery; after 24 hours without a photo the order is considered received complete and the store is no longer responsible.",
         "Full details are on the Shipping, Packaging & Returns page.",
       ],
     },
