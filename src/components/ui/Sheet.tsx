@@ -30,9 +30,16 @@ export function Sheet({
   const { t } = useI18n();
   const closeRef = useRef<HTMLButtonElement>(null);
 
+  // Callers pass a new onClose on every render (e.g. each keystroke in the checkout form). Keeping it in a ref
+  // stops the effect below from re-running and stealing focus from the field being typed in.
+  const onCloseRef = useRef(onClose);
+  useEffect(() => {
+    onCloseRef.current = onClose;
+  });
+
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onCloseRef.current();
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     window.addEventListener("keydown", onKey);
@@ -41,7 +48,7 @@ export function Sheet({
       document.body.style.overflow = prev;
       window.removeEventListener("keydown", onKey);
     };
-  }, [open, onClose]);
+  }, [open]);
 
   return (
     <div className={cn("fixed inset-0 z-[60]", !open && "pointer-events-none")} aria-hidden={!open} inert={!open}>
